@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compass-pharmacy.vercel.app/sitemap.xml

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>FOLDLINE pharmacy, Colombo · Compass Digital concept</title>
+  <meta name="description" content="FOLDLINE is a fictional Colombo pharmacy concept by Compass Digital, told as a folded patient leaflet: prescriptions, refills and a request slip.">
+  <link rel="canonical" href="https://compass-pharmacy.vercel.app/">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://compass-pharmacy.vercel.app/">
+  <meta property="og:title" content="FOLDLINE pharmacy, Colombo · Compass Digital concept">
+  <meta property="og:description" content="A fictional neighbourhood pharmacy, explained like the leaflet folded inside a medicine box. A Compass Digital portfolio concept.">
+  <meta property="og:image" content="https://compass-pharmacy.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preload" href="assets/fonts/familjen-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "FOLDLINE",
+        "url": "https://compass-pharmacy.vercel.app/",
+        "description": "A Compass Digital portfolio concept page for a fictional pharmacy in Colombo."
+      },
+      {
+        "@type": "Organization",
+        "name": "FOLDLINE",
+        "url": "https://compass-pharmacy.vercel.app/",
+        "description": "FOLDLINE is a fictional pharmacy brand, a Compass Digital portfolio concept. It is not a real pharmacy and does not dispense medicines."
+      }
+    ]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the leaflet</a>
+
+  <header class="top" id="top">
+    <a class="mark" href="#cover" aria-label="FOLDLINE, back to the cover">
+      <svg class="mark__cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>
+      <span translate="no">FOLDLINE</span>
+    </a>
+    <p class="top__where" aria-live="polite"><span class="top__sec" id="where-num">00</span> <span id="where-name">Cover</span></p>
+    <button class="find" type="button" id="find-open" aria-haspopup="dialog" aria-controls="palette">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span class="find__label">Find a section</span>
+      <kbd>/</kbd>
+    </button>
+  </header>
+
+  <dialog class="palette" id="palette" aria-labelledby="palette-title">
+    <form method="dialog" class="palette__box" id="palette-form">
+      <h2 class="palette__title" id="palette-title">Find a section of the leaflet</h2>
+      <div class="palette__field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr" for="palette-q">Search sections</label>
+        <input id="palette-q" type="search" autocomplete="off" spellcheck="false" placeholder="Type refill, counter, contact…" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+        <button class="palette__esc" type="submit" value="close" aria-label="Close">Esc</button>
+      </div>
+      <ul class="palette__list" id="palette-list" role="listbox" aria-label="Sections"></ul>
+      <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Enter</kbd> to open · <kbd>/</kbd> from anywhere</p>
+    </form>
+  </dialog>
+
+  <main id="main">
+    <div class="stage-wrap" id="stage-wrap">
+      <canvas class="scene" id="scene" aria-hidden="true"></canvas>
+
+      <section class="cover" id="cover" aria-labelledby="cover-title" data-palette="00|Cover|start home top">
+        <div class="wrap cover__grid">
+          <p class="cover__label">Package leaflet: information for the visitor</p>
+          <h1 class="cover__title" id="cover-title">A Colombo pharmacy, explained like the leaflet folded in the box</h1>
+          <p class="cover__lead"><span translate="no">FOLDLINE</span> is a neighbourhood pharmacy concept by Compass Digital. Read it one panel at a time: how a prescription is filled, checked and talked through, and how to ask for a refill.</p>
+          <div class="cover__actions">
+            <a class="btn btn--go" href="#request">Request a refill</a>
+            <a class="btn btn--line" href="#leaflet">Unfold the leaflet</a>
+          </div>
+          <dl class="cover__facts">
+            <div><dt>Panels</dt><dd>06</dd></div>
+            <div><dt>Where</dt><dd>Colombo, Sri Lanka</dd></div>
+            <div><dt>Status</dt><dd>Concept, sample content</dd></div>
+          </dl>
+        </div>
+        <div class="cover__still" aria-hidden="true">
+          <div class="zig">
+            <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="leaflet" id="leaflet" aria-labelledby="leaflet-title">
+        <h2 class="sr" id="leaflet-title">The leaflet, panel by panel</h2>
+        <div class="stage">
+          <ol class="panels">
+            <li class="panel" id="p01" data-num="01" data-photo="photo-1765031092161-a9ebe556117e" data-palette="01|What this leaflet is|about intro pharmacy" data-panel="A neighbourhood pharmacy concept for Colombo, explained the way the leaflet in a medicine box explains: one fold at a time.">
+              <article aria-labelledby="h01">
+                <p class="panel__num">01 <span>/ 06</span></p>
+                <h3 id="h01">What this leaflet is</h3>
+                <p>FOLDLINE is a neighbourhood pharmacy concept for Colombo. It is laid out the way the leaflet in a medicine box is laid out: short numbered panels, plain words, nothing hidden in the small print.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1765031092161-a9ebe556117e?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="Customers inside a brightly stocked pharmacy seen through its glass doors">
+              </article>
+            </li>
+            <li class="panel" id="p02" data-num="02" data-photo="photo-1580281658223-9b93f18ae9ae" data-palette="02|Bring your prescription|prescription paper counter" data-panel="Hand the prescription over at the counter, or tell us what is on your repeat list. We read it with you first.">
+              <article aria-labelledby="h02">
+                <p class="panel__num">02 <span>/ 06</span></p>
+                <h3 id="h02">Bring your prescription</h3>
+                <p>Hand the prescription over at the counter, or tell us what is on your repeat list. A pharmacist reads it with you before anything is picked from the shelf.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1580281658223-9b93f18ae9ae?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="A pharmacist in a white shirt choosing a box from a pharmacy display case">
+              </article>
+            </li>
+            <li class="panel" id="p03" data-num="03" data-photo="photo-1580281657527-47f249e8f4df" data-palette="03|We prepare it carefully|prepare pick label shelf" data-panel="Each item is picked, checked against the prescription again, and labelled in plain words.">
+              <article aria-labelledby="h03">
+                <p class="panel__num">03 <span>/ 06</span></p>
+                <h3 id="h03">We prepare it carefully</h3>
+                <p>Each item is picked from the shelf, checked against the prescription a second time, and labelled in plain words you can read at home.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="A pharmacist in a white coat reaching for a medicine box on the shelf">
+              </article>
+            </li>
+            <li class="panel" id="p04" data-num="04" data-photo="photo-1576091358783-a212ec293ff3" data-palette="04|We talk it through|talk questions pharmacist" data-panel="Before you leave, a pharmacist goes over what you are taking and answers your questions.">
+              <article aria-labelledby="h04">
+                <p class="panel__num">04 <span>/ 06</span></p>
+                <h3 id="h04">We talk it through</h3>
+                <p>Before you leave, a pharmacist goes over what you are taking and answers your questions. Ask anything about your medicines; that is what the counter is for.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1576091358783-a212ec293ff3?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="A pharmacist explaining a prescription bottle to an older woman at the counter">
+              </article>
+            </li>
+            <li class="panel" id="p05" data-num="05" data-photo="photo-1563213126-a4273aed2016" data-palette="05|Refills, when you need them|refill repeat routine organiser" data-panel="Tell us what you take regularly. Send a refill request and collect it when it is ready.">
+              <article aria-labelledby="h05">
+                <p class="panel__num">05 <span>/ 06</span></p>
+                <h3 id="h05">Refills, when you need them</h3>
+                <p>Tell us what you take regularly. Send a refill request from this page, and collect it when the pharmacy confirms it is ready. Nothing is dispensed until a pharmacist has checked it with you.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1563213126-a4273aed2016?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="A hand about to take medicine from a weekly pill organiser">
+              </article>
+            </li>
+            <li class="panel" id="p06" data-num="06" data-photo="photo-1696861286643-341a8d7a79e9" data-palette="06|The everyday shelf|shelf baby care personal everyday" data-panel="Everyday health, baby care and personal care, on shelves labelled so you can read them.">
+              <article aria-labelledby="h06">
+                <p class="panel__num">06 <span>/ 06</span></p>
+                <h3 id="h06">The everyday shelf</h3>
+                <p>Everyday health, baby care and personal care, on shelves labelled so you can find things without asking. When you are ready, fold the leaflet and fill in a request slip.</p>
+                <img class="panel__photo" src="https://images.unsplash.com/photo-1696861286643-341a8d7a79e9?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" width="1200" height="800" loading="lazy" decoding="async" alt="A pharmacy shelf lined with rows of medicine bottles">
+              </article>
+            </li>
+          </ol>
+          <div class="stage__meter" aria-hidden="true"><span id="meter"></span></div>
+          <p class="stage__note">Concept services: sample content for a Compass Digital portfolio piece. Nothing here is medical advice.</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="fold" aria-hidden="true"><span>fold here</span></div>
+
+    <section class="sheet" id="sheet" aria-labelledby="sheet-title" data-palette="07|Contact sheet|gallery photos inside shop">
+      <div class="wrap sheet__grid">
+        <div class="sheet__copy">
+          <h2 id="sheet-title">Inside the counter, on a contact sheet</h2>
+          <p>Stock photographs of pharmacy work, printed as proofs. Move over a frame to read it through the loupe, or tap one to open it.</p>
+          <p class="note">Stock photos from Unsplash, standing in for a real shop. They are not FOLDLINE's staff or premises.</p>
+        </div>
+        <div class="proofs" id="proofs">
+          <button class="proof" type="button" data-full="photo-1580281657529-557a6abb6387" data-alt="A pharmacist checking a medicine from the pharmacy shelves" style="--r:-1.2deg">
+            <img src="https://images.unsplash.com/photo-1580281657529-557a6abb6387?auto=format&amp;fit=crop&amp;w=700&amp;q=70" width="700" height="520" loading="lazy" decoding="async" alt="A pharmacist checking a medicine from the pharmacy shelves">
+            <span class="proof__no">Frame 07A</span>
+          </button>
+          <button class="proof" type="button" data-full="photo-1597121870960-7b5391b88b84" data-alt="Rows of green and white medicine boxes on a pharmacy shelf" style="--r:0.8deg">
+            <img src="https://images.unsplash.com/photo-1597121870960-7b5391b88b84?auto=format&amp;fit=crop&amp;w=700&amp;q=70" width="700" height="520" loading="lazy" decoding="async" alt="Rows of green and white medicine boxes on a pharmacy shelf">
+            <span class="proof__no">Frame 07B</span>
+          </button>
+          <button class="proof" type="button" data-full="photo-1671108503276-1d3d5ab23a3a" data-alt="A shelf of white and orange medicine bottles" style="--r:0.4deg">
+            <img src="https://images.unsplash.com/photo-1671108503276-1d3d5ab23a3a?auto=format&amp;fit=crop&amp;w=700&amp;q=70" width="700" height="520" loading="lazy" decoding="async" alt="A shelf of white and orange medicine bottles">
+            <span class="proof__no">Frame 07C</span>
+          </button>
+          <button class="proof" type="button" data-full="photo-1471864190281-a93a3070b6de" data-alt="Assorted tablets and capsules spread on a white surface" style="--r:-0.6deg">
+            <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&amp;fit=crop&amp;w=700&amp;q=70" width="700" height="520" loading="lazy" decoding="async" alt="Assorted tablets and capsules spread on a white surface">
+            <span class="proof__no">Frame 07D</span>
+          </button>
+          <div class="loupe" id="loupe" aria-hidden="true"></div>
+        </div>
+      </div>
+      <dialog class="viewer" id="viewer" aria-label="Photograph">
+        <form method="dialog"><button class="viewer__close" aria-label="Close photograph">Close</button></form>
+        <img id="viewer-img" src="" alt="" width="1600" height="1067">
+      </dialog>
+    </section>
+
+    <div class="fold" aria-hidden="true"><span>fold here</span></div>
+
+    <section class="request" id="request" aria-labelledby="request-title" data-palette="08|Request slip|form refill request whatsapp email order">
+      <div class="wrap">
+        <div class="request__head">
+          <h2 id="request-title">Tick what you need, and the slip prints itself</h2>
+          <p>Build a refill or collection request. When you send it, it opens in WhatsApp or your email with the slip written out. Nothing is paid, reserved or dispensed here; the pharmacy replies to confirm.</p>
+        </div>
+        <div class="request__grid">
+          <form class="check" id="check" novalidate>
+            <fieldset class="check__group">
+              <legend><span>A</span> What do you need</legend>
+              <p class="check__err" id="err-need" hidden>Tick at least one thing you need.</p>
+              <label class="tick"><input type="checkbox" name="need" value="Repeat prescription refill"><span class="tick__box" aria-hidden="true"></span>Repeat prescription refill</label>
+              <label class="tick"><input type="checkbox" name="need" value="New prescription to fill (original shown at the counter)"><span class="tick__box" aria-hidden="true"></span>New prescription to fill <em>(you show the original at the counter)</em></label>
+              <label class="tick"><input type="checkbox" name="need" value="Everyday health or baby care items"><span class="tick__box" aria-hidden="true"></span>Everyday health or baby care items</label>
+              <label class="tick"><input type="checkbox" name="need" value="A call back from a pharmacist"><span class="tick__box" aria-hidden="true"></span>A call back from a pharmacist</label>
+            </fieldset>
+
+            <fieldset class="check__group">
+              <legend><span>B</span> Items, as written on the box</legend>
+              <label class="field" for="items">Names and pack sizes <span class="opt">(optional)</span></label>
+              <textarea id="items" name="items" rows="3" maxlength="400" placeholder="One item per line, as printed on your box…"></textarea>
+              <p class="hint">Type what is printed on the box. A pharmacist checks everything with you; this page gives no medical advice.</p>
+            </fieldset>
+
+            <fieldset class="check__group">
+              <legend><span>C</span> How you collect</legend>
+              <label class="tick tick--radio"><input type="radio" name="collect" value="Pick up at the counter" checked><span class="tick__box" aria-hidden="true"></span>Pick up at the counter</label>
+              <label class="tick tick--radio"><input type="radio" name="collect" value="Delivery request (sample service)"><span class="tick__box" aria-hidden="true"></span>Ask about delivery <em>(sample service)</em></label>
+              <div class="when">
+                <div>
+                  <label class="field" for="day">Day</label>
+                  <input id="day" name="day" type="date" required>
+                  <p class="check__err" id="err-day" hidden>Pick a day from today onwards.</p>
+                </div>
+                <div role="group" aria-labelledby="slot-label">
+                  <p class="field" id="slot-label">Time of day</p>
+                  <div class="slots">
+                    <label class="slot"><input type="radio" name="slot" value="Morning" checked><span>Morning</span></label>
+                    <label class="slot"><input type="radio" name="slot" value="Afternoon"><span>Afternoon</span></label>
+                    <label class="slot"><input type="radio" name="slot" value="Evening"><span>Evening</span></label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="check__group">
+              <legend><span>D</span> Who to reply to</legend>
+              <div class="two">
+                <div>
+                  <label class="field" for="name">Your name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required placeholder="Full name…">
+                  <p class="check__err" id="err-name" hidden>Add your name so the pharmacy knows who to reply to.</p>
+                </div>
+                <div>
+                  <label class="field" for="phone">Mobile number</label>
+                  <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="07X XXX XXXX…">
+                  <p class="check__err" id="err-phone" hidden>Add a mobile number with at least 9 digits.</p>
+                </div>
+              </div>
+              <label class="field" for="area">Area in Colombo <span class="opt">(optional)</span></label>
+              <input id="area" name="area" type="text" autocomplete="address-level2" placeholder="For example, Dehiwala…">
+            </fieldset>
+          </form>
+
+          <aside class="till" aria-labelledby="slip-title">
+            <div class="till__slot" aria-hidden="true"></div>
+            <div class="slip" id="slip">
+              <h3 class="slip__head" id="slip-title"><span translate="no">FOLDLINE</span> request slip</h3>
+              <p class="slip__meta"><span id="slip-date"></span><span id="slip-code"></span></p>
+              <p class="slip__concept">Concept · sample · not a receipt</p>
+              <ol class="slip__lines" id="slip-lines" aria-live="polite">
+                <li class="slip__empty">Tick a box and lines print here…</li>
+              </ol>
+              <p class="slip__total"><span>To pay on this page</span><span>Nothing</span></p>
+              <div class="slip__bars" id="slip-bars" aria-hidden="true"></div>
+              <p class="slip__foot">The pharmacy replies to confirm. Bring the original prescription when you collect.</p>
+            </div>
+            <div class="till__send">
+              <button class="btn btn--go" type="button" id="send-wa">Send on WhatsApp</button>
+              <button class="btn btn--line" type="button" id="send-mail">Send by email</button>
+            </div>
+            <p class="till__status" id="send-status" role="status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact" data-palette="09|Contact|contact whatsapp email phone colombo">
+    <div class="wrap foot__grid">
+      <div>
+        <h2 class="foot__title">Questions about this page</h2>
+        <p>FOLDLINE is a fictional pharmacy, a portfolio concept designed and built by Compass Digital. Messages go to Compass Digital, not to a pharmacy.</p>
+      </div>
+      <ul class="foot__list" id="contact-list">
+        <li><span>WhatsApp</span><a data-contact="whatsapp" href="#">+94 76 365 1998</a></li>
+        <li><span>Email</span><a data-contact="email" href="#">info@compassdigital.space</a></li>
+        <li><span>Phone</span><a data-contact="phone" href="#">+94 76 365 1998</a></li>
+        <li><span>Studio</span><span data-contact="address">Colombo, Sri Lanka</span></li>
+      </ul>
+      <p class="foot__small">Photographs: Unsplash (National Cancer Institute, Bernd Dittrich, Laurynas Me, David Trinks, Franki Chamaki, Jeff Trierweiler, freestocks), credited in <a href="https://github.com/Compass-Digital-SL/compass-pharmacy/blob/main/CREDITS.md">CREDITS.md</a>. Concept and sample content only; nothing on this page is medical advice. © <span id="year">2026</span> Compass Digital.</p>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script type="module" src="script.js?v=1"></script>
+</body>
+</html>

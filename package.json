@@ -1,0 +1,11 @@
+{
+  "name": "compass-pharmacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOLDLINE, a fictional Colombo pharmacy concept landing page by Compass Digital.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
